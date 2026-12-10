@@ -1,0 +1,3 @@
+# Methodology (Requirements Collection)
+
+Requirements were collected by (1) an interview with the administrative staff using questions on registration, payment, attendance, trainers, records, problems, and expectations; (2) observation of the books, the payment tick table, and receipt screenshots; and (3) analysis of the collected data into numbered “shall” requirements. The system is modeled with UML using StarUML.
