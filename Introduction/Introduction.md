@@ -1,0 +1,3 @@
+# Introduction
+
+The Golden Time Gym Management System is a proposed computerized application for coordinating the gym's day-to-day operations. It is intended to manage member registration and profiles, membership plans and renewals, attendance, trainer information, class schedules, payment records, receipts, and management reports. The system will centralize operational information, reduce reliance on paper records, and help staff provide organized services to members.
