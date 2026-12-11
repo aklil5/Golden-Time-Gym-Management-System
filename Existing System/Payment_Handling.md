@@ -1,0 +1,3 @@
+# Payment Handling
+
+Members may pay by cash, bank transfer, Telebirr, or CBE Birr. The fee is birr per month; members who pay for 3 or 6 months also receive a meal plan. For mobile payments, staff take a screenshot of the receipt. A paper table has a tick for each paid month, and staff read it to know when payment is due. If a member is 2 days late, 50 birr is added and keeps being added until the member pays.

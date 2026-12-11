@@ -1,0 +1,3 @@
+# Overview
+
+The gym’s operations are managed manually, and member information is tracked only through paper file documentation. No computer system or electronic record is used. Staff register members on paper, check membership dates manually, record payments independently, and search the paper files whenever they need to know a member’s current status or prepare operational and financial summaries.
