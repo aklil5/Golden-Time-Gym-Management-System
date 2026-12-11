@@ -1,0 +1,3 @@
+# Scalability
+
+The initial system serves one gym on one computer. Its layered, modular design lets it grow: the database layer can be moved from SQLite to a client-server database if several computers or branches need shared data, and new modules (online payment, member portal, class scheduling) can be added without rewriting existing ones. In the future, it may also be connected to hardware at the entrance that detects a person’s face and checks whether that person has paid.
