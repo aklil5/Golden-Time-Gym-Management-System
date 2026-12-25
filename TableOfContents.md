@@ -26,7 +26,8 @@
 - 3.5 Payment Method
 - 3.6 Scalability
 - 3.7 Tools and Technology
-- 3.8 System Models
+- 3.8 Implementation approach
+- 3.9 System Models
   - Use Case Diagram
 
 ## 4.0 Conclusion
