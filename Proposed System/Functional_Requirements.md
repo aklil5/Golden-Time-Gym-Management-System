@@ -30,7 +30,7 @@
 |----|-------------|
 | FR-10 | The system shall record payments (amount, date, method, months covered) by cash, bank transfer, Telebirr, or CBE Birr. |
 | FR-11 | The system shall store the reference number and the receipt screenshot for bank and mobile payments. |
-| FR-12 | The system shall calculate the late fee automatically (BR-03) and show it with the amount due. |
+| FR-12 | The system shall calculate the late fee automatically and show it with the amount due. |
 | FR-13 | The system shall generate a PDF receipt and keep each member's payment history. |
 | FR-14 | The system shall void a wrong payment with a recorded reason instead of deleting it. |
 
